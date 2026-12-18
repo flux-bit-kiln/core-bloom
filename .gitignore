@@ -1,0 +1,10 @@
+# flux-bit-kiln/core-bloom
+__pycache__/
+.venv/
+*.pyc
+dist/
+.vscode/
+.env.*.local
+*.log
+.pytest_cache/
+.idea/
